@@ -51,7 +51,7 @@
 
 <p align="center">
   <img height="190em" src="https://github-stats.vercel.app/api?username=Pablirry&show_icons=true&theme=radical" />
-  <img height="190em" src="https://streak-stats.demolab.com?user=Pablirry&theme=radical&hide_border=true&theme=radical" />
+
 </p>
 
 <p align="center">
