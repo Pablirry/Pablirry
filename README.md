@@ -1,7 +1,7 @@
 ![Teclado retro iluminado en violeta](assets/portada.webp)
 
 <h1 align="center">Pablo López Ruiz</h1>
-<p align="center"><strong>Desarrollo web y Odoo · Técnico Superior en DAM · Asturias</strong></p>
+<p align="center"><strong>Desarrollo web y Odoo · IA aplicada · Técnico Superior en DAM · Asturias</strong></p>
 <p align="center">
   <a href="https://pablirry-portfolio.jocosepatio256.chatgpt.site/"><strong>Ver portfolio</strong></a>
   · <a href="https://pablirry-portfolio.jocosepatio256.chatgpt.site/#experiencia">Experiencia</a>
@@ -9,6 +9,14 @@
 </p>
 
 Personalizo módulos de Odoo con Python y XML. También construyo aplicaciones web que integran pagos, gestión de datos y operaciones. Me interesan las oportunidades en **desarrollo web, Odoo y soporte IT**.
+
+## Inteligencia artificial aplicada
+
+Tengo un **manejo avanzado de herramientas de IA** y las aplico en las distintas etapas de un proyecto.
+
+- **Desarrollo asistido.** Uso ChatGPT y Codex para planificar cambios, escribir y revisar código y depurar problemas. Compruebo los cambios con pruebas.
+- **Automatización.** Configuro flujos recurrentes para buscar, filtrar y resumir información útil.
+- **Asistentes.** He trabajado con Gemini en el [asistente de Hardcore Asturias](https://pablirry-portfolio.jocosepatio256.chatgpt.site/#asistente), que responde dudas sobre artistas, programación y entradas. El modo de voz está en desarrollo.
 
 ## Proyectos destacados
 
