@@ -16,7 +16,7 @@ Tengo un **manejo avanzado de herramientas de IA** y las aplico en las distintas
 
 - **Desarrollo asistido.** Uso ChatGPT y Codex para planificar cambios, escribir y revisar código y depurar problemas. Compruebo los cambios con pruebas.
 - **Automatización.** Configuro flujos recurrentes para buscar, filtrar y resumir información útil.
-- **Asistentes.** He trabajado con Gemini en el [asistente de Hardcore Asturias](https://pablirry-portfolio.jocosepatio256.chatgpt.site/#asistente), que responde dudas sobre artistas, programación y entradas. El modo de voz está en desarrollo.
+- **Asistentes.** He trabajado con Gemini en el [asistente de Hardcore Asturias](https://pablirry-portfolio.jocosepatio256.chatgpt.site/#asistente), que responde dudas sobre artistas, programación y entradas. La [web pública](https://hardcoreasturias.onrender.com/) incluye conversación por voz en directo, con labios y gestos del avatar animados de forma aproximada a partir del audio.
 
 ## Proyectos destacados
 
