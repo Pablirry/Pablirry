@@ -23,7 +23,7 @@ Tengo un **manejo avanzado de herramientas de IA** y las aplico en las distintas
 | Proyecto | Qué muestra |
 | --- | --- |
 | [Hardcore Asturias](https://pablirry-portfolio.jocosepatio256.chatgpt.site/#hardcore-asturias) | Plataforma de eventos con Node.js, PostgreSQL, Stripe y entradas con QR. Incluye un [panel de gestión](https://pablirry-portfolio.jocosepatio256.chatgpt.site/#erp) y un [asistente de eventos](https://pablirry-portfolio.jocosepatio256.chatgpt.site/#asistente). |
-| [Desarrollo con Odoo](https://pablirry-portfolio.jocosepatio256.chatgpt.site/#odoo) | Personalización de módulos en CONTE y desarrollo y migraciones en Eticco Freelosophy. |
+| [Desarrollo con Odoo](https://pablirry-portfolio.jocosepatio256.chatgpt.site/#odoo) | Personalización de módulos en CONTEL y desarrollo y migraciones en Eticco Freelosophy. |
 | [AsturTerra](https://github.com/Pablirry/AsturTerra) | Aplicación de escritorio en Java, Swing y MySQL para gestionar rutas, reservas y eventos turísticos de Asturias. |
 | [Gestión de notas](https://github.com/Pablirry/GestionNotasDjango) | Proyecto de Python y Django para organizar notas y marcarlas como favoritas. |
 
